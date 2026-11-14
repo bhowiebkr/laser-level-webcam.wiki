@@ -13,12 +13,12 @@
 - [Cameras](Cameras)
 - [Sensors](Sensors)
 - [Lasers](Lasers)
-- [Removing the lens](Removing-the-Lens)
+- [Remove the lens](Remove-the-Lens)
 - [Mounts and blocks](Mounts-and-Blocks)
-- [Buying a camera](Buying-a-Camera)
+- [Select a camera](Select-a-Camera)
 
 **Help**
-- [Contributing to the wiki](Contributing-to-the-Wiki)
+- [Add to the wiki](Add-to-the-Wiki)
 - [Template: Setup](Template-Setup)
 - [Template: Camera](Template-Camera)
 

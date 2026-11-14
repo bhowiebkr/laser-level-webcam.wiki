@@ -1,4 +1,4 @@
-Copy this page into a new page named `Setup` and a short name. Do not use a colon in a page name. Remove the lines in *italics*. Write "unknown" for what you do not know.
+Copy this page into a new page. Name it `Setup` and a short name. Do not use a colon in a page name. Remove the lines in *italics*. If you do not know a value, write "unknown".
 
 ---
 
@@ -8,7 +8,7 @@ Copy this page into a new page named `Setup` and a short name. Do not use a colo
 - **Material**: *cast iron, granite, steel, concrete, …*
 - **Size**: *length × width*
 - **Measurement**: *straightness along one line, or flatness of an area*
-- **Why**: *for example: scraping a surface, levelling a machine, checking a used plate*
+- **Reason**: *for example: scrape a surface, level a machine, examine a used plate*
 
 ## Laser
 
@@ -16,7 +16,7 @@ Copy this page into a new page named `Setup` and a short name. Do not use a colo
 - **Type**: *line, cross-line or rotary*
 - **Colour**: *red or green, and the wavelength if you know it*
 - **Self-levelling**: *yes or no; locked or free during the measurement*
-- **Distance from the laser to the furthest station**:
+- **Distance from the laser to the farthest station**:
 
 ## Camera and sensor
 
@@ -34,40 +34,40 @@ Copy this page into a new page named `Setup` and a short name. Do not use a colo
 - **Mode**: *size, frame rate and format, for example 1920×1080, 30 fps, MJPEG*
 - **Locked controls**: *exposure, gain, focus, white balance*
 - **Beam finder**: *the settings that you changed, and why*
-- **Wait**: *the **Planned run** and the **Allowed drift**, and how long Wait took to show Ready*
+- **Wait**: *the **Planned run** and the **Allowed drift**, and the time until Wait showed Ready*
 
 ## Mount and block
 
 - **Block**: *material, size, feet*
-- **How the camera is held**: *see [Mounts and blocks](Mounts-and-Blocks)*
-- **Light**: *how you keep room light off the sensor*
+- **Camera mount**: *refer to [Mounts and blocks](Mounts-and-Blocks)*
+- **Light**: *how you keep room light away from the sensor*
 
 *Add a picture of the block and the camera.*
 
 ## Room
 
-- **Temperature**: *steady or not; heating or air conditioning near the set-up*
+- **Temperature**: *stable or not; a heater or air conditioning near the set-up*
 - **Vibration**: *machines, fans, traffic, persons near the set-up*
 
 ## Results
 
-- **Stations**: *number and spacing*
+- **Stations**: *number and distance between stations*
 - **Repeatability**: *the difference between repeated readings of the same station, in µm*
 - **Straightness or flatness**: *from **4 Results**, in µm*
 - **Compared with**: *another method, for example a dial indicator or a level, and its result*
 
-*Add pictures of **2 Wait**, **3 Measure** and **4 Results**. Look at each picture for private information first.*
+*Add pictures of **2 Wait**, **3 Measure** and **4 Results**. First, look at each picture for private information.*
 
-## What worked and what did not
+## What operated and what did not
 
-- *What gave steady readings*
+- *What gave stable readings*
 - *What caused noise or drift*
-- *What you would do another time*
+- *What you will do differently the next time*
 
 ## Feedback on the tool
 
 - *What was easy*
-- *What was hard to understand*
-- *What you would like the tool to do*
+- *What was difficult to understand*
+- *What you want the tool to do*
 
-*For a bug, open an [issue](https://github.com/bhowiebkr/laser-level-webcam/issues) and link it here.*
+*For a bug, open an [issue](https://github.com/bhowiebkr/laser-level-webcam/issues). Add a link to it here.*

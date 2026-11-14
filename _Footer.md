@@ -1,1 +1,1 @@
-Anyone can edit this wiki. Add your set-up, your camera or your result: [Contributing to the wiki](Contributing-to-the-Wiki). Leave out names, serial numbers and private paths.
+All persons can edit this wiki. Add your set-up, your camera or your result: [Add to the wiki](Add-to-the-Wiki). Do not write names, serial numbers or private paths.
