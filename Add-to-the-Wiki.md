@@ -55,4 +55,4 @@ An agent that operates in this repository can write a draft page for you. It rea
 - Get the facts from the `laser` tool: `laser camera --list`, `laser camera --usb` and `laser results`.
 - Ask you for the other data.
 - Not write names and private paths.
-- Show you the draft. You save the page yourself.
+- Show you the draft. Save the page only with your approval.
