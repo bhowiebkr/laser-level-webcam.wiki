@@ -1,1 +1,1 @@
-All persons can edit this wiki. Add your set-up, your camera or your result: [Add to the wiki](Add-to-the-Wiki). Do not write names, serial numbers or private paths.
+Only collaborators can edit this wiki. To add your set-up, your camera or your result, post it in [Show and tell](https://github.com/bhowiebkr/laser-level-webcam/discussions/categories/show-and-tell). [Add to the wiki](Add-to-the-Wiki) tells how. Do not write names, serial numbers or private paths.

@@ -1,6 +1,21 @@
-All persons with a GitHub account can edit this wiki. A set-up that did not operate correctly also helps other persons.
+Only the collaborators of the repository can edit this wiki. Other persons post their page in [Show and tell](https://github.com/bhowiebkr/laser-level-webcam/discussions/categories/show-and-tell), and a collaborator adds it to the wiki. A set-up that did not operate correctly also helps other persons.
+
+## Post in Show and tell
+
+1. Sign in to GitHub.
+2. Open [Show and tell](https://github.com/bhowiebkr/laser-level-webcam/discussions/categories/show-and-tell).
+3. Click **New discussion**.
+4. Write a title, for example "Set-up: granite plate, 600 mm" or "Camera: C922 Pro Stream Webcam".
+5. For a set-up or a camera, copy a template into the text: [Template: Setup](Template-Setup) or [Template: Camera](Template-Camera).
+6. For a row in a table, for example on [Lasers](Lasers) or [Results](Results), write the value of each column.
+7. Drag your pictures into the text.
+8. Click **Start discussion**.
+
+A collaborator copies your post to the wiki and adds a link to it.
 
 ## Add a page
+
+Only collaborators can do these steps.
 
 1. Sign in to GitHub.
 2. Open the page that you want to add to, for example [Setups](Setups) or [Cameras](Cameras).
@@ -37,6 +52,8 @@ To see the changes and who made them, click the **revisions** link below the pag
 
 ## Pictures
 
+In a post in Show and tell, drag the picture into the text. For a wiki page:
+
 1. On the repository, open an issue or a pull request, or edit a comment box on GitHub.
 2. Drag the picture into the box. GitHub uploads the picture and writes a link.
 3. Copy the link into the wiki page.
@@ -55,4 +72,4 @@ An agent that operates in this repository can write a draft page for you. It rea
 - Get the facts from the `laser` tool: `laser camera --list`, `laser camera --usb` and `laser results`.
 - Ask you for the other data.
 - Not write names and private paths.
-- Show you the draft. Save the page only with your approval.
+- Show you the draft. Save the page, or post it in Show and tell if you cannot edit the wiki, only with your approval.

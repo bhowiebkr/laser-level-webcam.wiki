@@ -2,7 +2,7 @@ This is the wiki of Laser Level Webcam.
 
 The [README](https://github.com/bhowiebkr/laser-level-webcam#readme) tells how to use the program. This wiki tells what persons found when they used it: their set-ups, their cameras and sensors, their lasers and their results.
 
-All persons with a GitHub account can edit these pages. Add your set-up, also if it does not operate well. A set-up that did not operate correctly tells the next person what not to do.
+Only the collaborators of the repository can edit these pages. To add your set-up, your camera or your result, post it in [Show and tell](https://github.com/bhowiebkr/laser-level-webcam/discussions/categories/show-and-tell). A collaborator adds it here. Add your set-up, also if it does not operate well. A set-up that did not operate correctly tells the next person what not to do.
 
 ## Pages
 
